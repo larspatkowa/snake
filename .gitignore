@@ -1,0 +1,45 @@
+# virtual envs
+.venv/
+venv/
+env/
+
+# bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# build / install
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# trained outputs (remove these lines if you want to commit a pretrained model)
+weights.pth
+*.onnx
+
+# env and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
